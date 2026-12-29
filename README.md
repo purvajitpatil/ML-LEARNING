@@ -56,6 +56,14 @@ New days will be added as `ML_dayN.ipynb`, and this README will track the progre
 
 ---
 
+### Plots from the notebook
+
+| Medical charges are skewed to the right | Correlations between the numeric columns |
+|---|---|
+| ![Histogram of medical charges](images/charges.png) | ![Correlation heatmap](images/correlations.png) |
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Python 3**
